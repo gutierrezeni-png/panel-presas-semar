@@ -36,7 +36,7 @@
   }
 
   .wrap {
-    max-width: 720px;
+    max-width: 1060px;
     margin: 0 auto;
   }
 
@@ -130,6 +130,7 @@
   }
 
   .rosa-viento { width: 180px; height: 180px; }
+  .compas-contenedor > div { white-space: nowrap; }
 
   .compas-contenedor {
     display: flex;
@@ -241,6 +242,7 @@
     overflow-x: auto;
   }
 
+  @media (min-width: 900px) { .tabla-caja::after { display: none; } }
   .tabla-caja::after {
     content: '';
     position: absolute;
@@ -253,7 +255,7 @@
 
   table.tabla-pronostico {
     width: 100%;
-    min-width: 760px;
+    min-width: 680px;
     border-collapse: collapse;
     font-size: 0.82rem;
   }
@@ -368,7 +370,6 @@
       </div>
     </div>
     <div class="nota-tabla">* Lluvia sin corrección de sesgo todavía (pendiente de más datos históricos de GFS)</div>
-    <div class="nota-tabla">Verificación de lluvia: compara la lluvia del modelo con la diferencia entre temperatura y punto de rocío (T − Td). <span class="ver-respaldada">Respaldada</span>: hay lluvia y T − Td ≤ 3 °C. <span class="ver-posible">Posible</span>: hay lluvia y T − Td de 3 a 6 °C. <span class="ver-dudosa">Dudosa</span>: hay lluvia pero T − Td &gt; 6 °C (aire seco en superficie). <span class="ver-saturado">Casi saturado</span>: sin lluvia en el modelo pero T − Td ≤ 2 °C (posible llovizna o neblina).</div>
   </div>
 
   <footer>Corrección de sesgo aplicada sobre pronóstico GFS · datos calibrados con estaciones EIO Salina Cruz y San Dionisio del Mar</footer>
@@ -440,7 +441,6 @@ function construirTablaPronostico(registros, indiceActual = 0) {
       <th>Racha</th>
       <th>Presión</th>
       <th>Lluvia*</th>
-      <th>Verificación</th>
     </tr>
   `;
 
@@ -452,7 +452,6 @@ function construirTablaPronostico(registros, indiceActual = 0) {
     const lluvia = r.precip_mm !== null && r.precip_mm !== undefined ? r.precip_mm : 0;
     const td = puntoRocio(r.temp_c, r.humedad_pct);
     const dep = td !== null ? r.temp_c - td : null;
-    const ver = verificarLluvia(r.precip_mm, dep);
 
     filas += `
       <tr class="${i === indiceActual ? 'fila-actual' : ''}">
@@ -466,7 +465,6 @@ function construirTablaPronostico(registros, indiceActual = 0) {
         <td class="col-racha">${rachaKmh} km/h</td>
         <td>${r.presion_hpa ?? '—'} hPa</td>
         <td class="col-lluvia">${lluvia} mm</td>
-        <td class="${ver.clase}">${ver.texto}</td>
       </tr>
     `;
   });
