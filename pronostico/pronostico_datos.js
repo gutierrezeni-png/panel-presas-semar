@@ -1,5 +1,5 @@
 // Generado automáticamente por generar_datos_app.py -- no editar a mano.
-var PRONOSTICO_GENERADO = "2026-12-19T05:02-06:00";
+var PRONOSTICO_GENERADO = "2026-12-19T05:42-06:00";
 var PRONOSTICOS = {
   "salina_cruz": {
     "nombre": "Salina Cruz",
@@ -81,17 +81,6 @@ var PRONOSTICOS = {
         "viento_dir_deg": 3.0,
         "racha_ms": 9.2,
         "presion_hpa": 1013.3,
-        "precip_mm": 0.0
-      },
-      {
-        "tiempo": "2026-12-19T13:00:00Z",
-        "horizonte_h": 7,
-        "temp_c": 24.5,
-        "humedad_pct": 74.0,
-        "viento_ms": 5.8,
-        "viento_dir_deg": 351.0,
-        "racha_ms": 10.4,
-        "presion_hpa": 1013.8,
         "precip_mm": 0.0
       },
       {
