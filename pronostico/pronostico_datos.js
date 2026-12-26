@@ -1,5 +1,5 @@
 // Generado automáticamente por generar_datos_app.py -- no editar a mano.
-var PRONOSTICO_GENERADO = "2026-12-25T23:02-06:00";
+var PRONOSTICO_GENERADO = "2026-12-26T02:35-06:00";
 var PRONOSTICOS = {
   "salina_cruz": {
     "nombre": "Salina Cruz",
@@ -13,7 +13,7 @@ var PRONOSTICOS = {
         "humedad_pct": 65.0,
         "viento_ms": 10.7,
         "viento_dir_deg": 305.0,
-        "racha_ms": 18.8,
+        "racha_ms": 19.1,
         "presion_hpa": 1018.3,
         "precip_mm": 0.0
       },
@@ -24,7 +24,7 @@ var PRONOSTICOS = {
         "humedad_pct": 61.0,
         "viento_ms": 11.2,
         "viento_dir_deg": 314.0,
-        "racha_ms": 18.8,
+        "racha_ms": 19.0,
         "presion_hpa": 1018.9,
         "precip_mm": 0.0
       },
@@ -35,7 +35,7 @@ var PRONOSTICOS = {
         "humedad_pct": 57.0,
         "viento_ms": 11.4,
         "viento_dir_deg": 324.0,
-        "racha_ms": 18.8,
+        "racha_ms": 18.5,
         "presion_hpa": 1019.7,
         "precip_mm": 0.0
       },
@@ -46,8 +46,8 @@ var PRONOSTICOS = {
         "humedad_pct": 55.0,
         "viento_ms": 11.0,
         "viento_dir_deg": 335.0,
-        "racha_ms": 18.2,
-        "presion_hpa": 1020.4,
+        "racha_ms": 18.3,
+        "presion_hpa": 1020.2,
         "precip_mm": 0.0
       },
       {
@@ -58,7 +58,7 @@ var PRONOSTICOS = {
         "viento_ms": 10.7,
         "viento_dir_deg": 347.0,
         "racha_ms": 17.8,
-        "presion_hpa": 1020.4,
+        "presion_hpa": 1020.3,
         "precip_mm": 0.0
       },
       {
@@ -68,8 +68,8 @@ var PRONOSTICOS = {
         "humedad_pct": 51.0,
         "viento_ms": 10.8,
         "viento_dir_deg": 360.0,
-        "racha_ms": 17.3,
-        "presion_hpa": 1020.1,
+        "racha_ms": 17.6,
+        "presion_hpa": 1019.9,
         "precip_mm": 0.0
       },
       {
@@ -79,8 +79,8 @@ var PRONOSTICOS = {
         "humedad_pct": 50.0,
         "viento_ms": 10.2,
         "viento_dir_deg": 13.0,
-        "racha_ms": 16.4,
-        "presion_hpa": 1019.4,
+        "racha_ms": 16.7,
+        "presion_hpa": 1019.5,
         "precip_mm": 0.0
       },
       {
@@ -91,7 +91,7 @@ var PRONOSTICOS = {
         "viento_ms": 9.8,
         "viento_dir_deg": 12.0,
         "racha_ms": 15.9,
-        "presion_hpa": 1019.0,
+        "presion_hpa": 1019.1,
         "precip_mm": 0.0
       },
       {
@@ -101,8 +101,8 @@ var PRONOSTICOS = {
         "humedad_pct": 51.0,
         "viento_ms": 8.7,
         "viento_dir_deg": 13.0,
-        "racha_ms": 15.1,
-        "presion_hpa": 1018.3,
+        "racha_ms": 15.0,
+        "presion_hpa": 1018.4,
         "precip_mm": 0.0
       },
       {
@@ -112,8 +112,8 @@ var PRONOSTICOS = {
         "humedad_pct": 55.0,
         "viento_ms": 7.9,
         "viento_dir_deg": 16.0,
-        "racha_ms": 14.4,
-        "presion_hpa": 1017.8,
+        "racha_ms": 14.0,
+        "presion_hpa": 1017.7,
         "precip_mm": 0.0
       },
       {
@@ -123,7 +123,7 @@ var PRONOSTICOS = {
         "humedad_pct": 57.0,
         "viento_ms": 7.6,
         "viento_dir_deg": 17.0,
-        "racha_ms": 14.1,
+        "racha_ms": 14.0,
         "presion_hpa": 1017.6,
         "precip_mm": 0.0
       },
@@ -145,7 +145,7 @@ var PRONOSTICOS = {
         "humedad_pct": 58.0,
         "viento_ms": 7.1,
         "viento_dir_deg": 17.0,
-        "racha_ms": 13.0,
+        "racha_ms": 12.9,
         "presion_hpa": 1018.1,
         "precip_mm": 0.0
       },
@@ -156,7 +156,7 @@ var PRONOSTICOS = {
         "humedad_pct": 64.0,
         "viento_ms": 6.9,
         "viento_dir_deg": 4.0,
-        "racha_ms": 12.6,
+        "racha_ms": 12.4,
         "presion_hpa": 1018.8,
         "precip_mm": 0.0
       },
@@ -167,8 +167,8 @@ var PRONOSTICOS = {
         "humedad_pct": 63.0,
         "viento_ms": 7.1,
         "viento_dir_deg": 351.0,
-        "racha_ms": 11.4,
-        "presion_hpa": 1019.3,
+        "racha_ms": 11.6,
+        "presion_hpa": 1019.4,
         "precip_mm": 0.0
       },
       {
@@ -178,8 +178,8 @@ var PRONOSTICOS = {
         "humedad_pct": 56.0,
         "viento_ms": 8.2,
         "viento_dir_deg": 345.0,
-        "racha_ms": 11.2,
-        "presion_hpa": 1019.6,
+        "racha_ms": 11.7,
+        "presion_hpa": 1019.7,
         "precip_mm": 0.0
       },
       {
@@ -200,8 +200,8 @@ var PRONOSTICOS = {
         "humedad_pct": 58.0,
         "viento_ms": 8.0,
         "viento_dir_deg": 330.0,
-        "racha_ms": 9.3,
-        "presion_hpa": 1018.5,
+        "racha_ms": 9.5,
+        "presion_hpa": 1018.7,
         "precip_mm": 0.0
       },
       {
@@ -222,8 +222,8 @@ var PRONOSTICOS = {
         "humedad_pct": 55.0,
         "viento_ms": 6.1,
         "viento_dir_deg": 325.0,
-        "racha_ms": 8.2,
-        "presion_hpa": 1015.5,
+        "racha_ms": 8.1,
+        "presion_hpa": 1015.6,
         "precip_mm": 0.0
       },
       {
@@ -233,8 +233,8 @@ var PRONOSTICOS = {
         "humedad_pct": 51.0,
         "viento_ms": 5.3,
         "viento_dir_deg": 331.0,
-        "racha_ms": 7.7,
-        "presion_hpa": 1013.8,
+        "racha_ms": 7.4,
+        "presion_hpa": 1013.9,
         "precip_mm": 0.0
       },
       {
@@ -244,7 +244,7 @@ var PRONOSTICOS = {
         "humedad_pct": 51.0,
         "viento_ms": 5.9,
         "viento_dir_deg": 333.0,
-        "racha_ms": 7.9,
+        "racha_ms": 7.6,
         "presion_hpa": 1013.1,
         "precip_mm": 0.0
       },
@@ -255,8 +255,8 @@ var PRONOSTICOS = {
         "humedad_pct": 52.0,
         "viento_ms": 6.9,
         "viento_dir_deg": 334.0,
-        "racha_ms": 8.7,
-        "presion_hpa": 1013.0,
+        "racha_ms": 8.5,
+        "presion_hpa": 1012.9,
         "precip_mm": 0.0
       },
       {
@@ -266,8 +266,8 @@ var PRONOSTICOS = {
         "humedad_pct": 57.0,
         "viento_ms": 7.5,
         "viento_dir_deg": 330.0,
-        "racha_ms": 10.1,
-        "presion_hpa": 1013.7,
+        "racha_ms": 9.7,
+        "presion_hpa": 1013.5,
         "precip_mm": 0.0
       },
       {
@@ -278,7 +278,7 @@ var PRONOSTICOS = {
         "viento_ms": 7.8,
         "viento_dir_deg": 324.0,
         "racha_ms": 11.2,
-        "presion_hpa": 1014.5,
+        "presion_hpa": 1014.3,
         "precip_mm": 0.0
       },
       {
@@ -288,8 +288,8 @@ var PRONOSTICOS = {
         "humedad_pct": 63.0,
         "viento_ms": 8.0,
         "viento_dir_deg": 327.0,
-        "racha_ms": 11.9,
-        "presion_hpa": 1015.4,
+        "racha_ms": 11.8,
+        "presion_hpa": 1015.2,
         "precip_mm": 0.0
       },
       {
@@ -299,8 +299,8 @@ var PRONOSTICOS = {
         "humedad_pct": 66.0,
         "viento_ms": 8.0,
         "viento_dir_deg": 335.0,
-        "racha_ms": 11.9,
-        "presion_hpa": 1016.4,
+        "racha_ms": 11.8,
+        "presion_hpa": 1016.3,
         "precip_mm": 0.0
       },
       {
@@ -310,8 +310,8 @@ var PRONOSTICOS = {
         "humedad_pct": 67.0,
         "viento_ms": 8.0,
         "viento_dir_deg": 346.0,
-        "racha_ms": 12.8,
-        "presion_hpa": 1017.3,
+        "racha_ms": 12.7,
+        "presion_hpa": 1017.2,
         "precip_mm": 0.0
       },
       {
@@ -321,8 +321,8 @@ var PRONOSTICOS = {
         "humedad_pct": 68.0,
         "viento_ms": 7.9,
         "viento_dir_deg": 357.0,
-        "racha_ms": 13.5,
-        "presion_hpa": 1017.6,
+        "racha_ms": 13.7,
+        "presion_hpa": 1017.5,
         "precip_mm": 0.0
       },
       {
@@ -332,7 +332,7 @@ var PRONOSTICOS = {
         "humedad_pct": 66.0,
         "viento_ms": 7.8,
         "viento_dir_deg": 8.0,
-        "racha_ms": 14.5,
+        "racha_ms": 14.3,
         "presion_hpa": 1017.5,
         "precip_mm": 0.0
       },
@@ -344,7 +344,7 @@ var PRONOSTICOS = {
         "viento_ms": 8.3,
         "viento_dir_deg": 18.0,
         "racha_ms": 16.4,
-        "presion_hpa": 1017.3,
+        "presion_hpa": 1017.2,
         "precip_mm": 0.0
       },
       {
@@ -354,7 +354,7 @@ var PRONOSTICOS = {
         "humedad_pct": 53.0,
         "viento_ms": 9.3,
         "viento_dir_deg": 17.0,
-        "racha_ms": 17.5,
+        "racha_ms": 17.7,
         "presion_hpa": 1016.9,
         "precip_mm": 0.0
       },
@@ -365,7 +365,7 @@ var PRONOSTICOS = {
         "humedad_pct": 50.0,
         "viento_ms": 9.1,
         "viento_dir_deg": 14.0,
-        "racha_ms": 17.6,
+        "racha_ms": 17.7,
         "presion_hpa": 1016.2,
         "precip_mm": 0.0
       },
@@ -376,8 +376,8 @@ var PRONOSTICOS = {
         "humedad_pct": 50.0,
         "viento_ms": 8.7,
         "viento_dir_deg": 11.0,
-        "racha_ms": 17.2,
-        "presion_hpa": 1015.6,
+        "racha_ms": 17.5,
+        "presion_hpa": 1015.7,
         "precip_mm": 0.0
       },
       {
@@ -387,8 +387,8 @@ var PRONOSTICOS = {
         "humedad_pct": 53.0,
         "viento_ms": 7.6,
         "viento_dir_deg": 12.0,
-        "racha_ms": 16.9,
-        "presion_hpa": 1015.3,
+        "racha_ms": 16.8,
+        "presion_hpa": 1015.5,
         "precip_mm": 0.0
       },
       {
@@ -398,8 +398,8 @@ var PRONOSTICOS = {
         "humedad_pct": 56.0,
         "viento_ms": 6.3,
         "viento_dir_deg": 13.0,
-        "racha_ms": 16.9,
-        "presion_hpa": 1015.7,
+        "racha_ms": 15.8,
+        "presion_hpa": 1015.9,
         "precip_mm": 0.0
       },
       {
@@ -409,8 +409,19 @@ var PRONOSTICOS = {
         "humedad_pct": 59.0,
         "viento_ms": 6.7,
         "viento_dir_deg": 12.0,
-        "racha_ms": 17.5,
-        "presion_hpa": 1016.0,
+        "racha_ms": 16.4,
+        "presion_hpa": 1016.3,
+        "precip_mm": 0.0
+      },
+      {
+        "tiempo": "2026-12-27T13:00:00Z",
+        "horizonte_h": 37,
+        "temp_c": 25.1,
+        "humedad_pct": 59.0,
+        "viento_ms": 7.9,
+        "viento_dir_deg": 4.0,
+        "racha_ms": 18.0,
+        "presion_hpa": 1016.8,
         "precip_mm": 0.0
       },
       {
@@ -420,8 +431,8 @@ var PRONOSTICOS = {
         "humedad_pct": 55.0,
         "viento_ms": 9.5,
         "viento_dir_deg": 354.0,
-        "racha_ms": 19.0,
-        "presion_hpa": 1017.3,
+        "racha_ms": 18.8,
+        "presion_hpa": 1017.7,
         "precip_mm": 0.0
       },
       {
@@ -431,8 +442,8 @@ var PRONOSTICOS = {
         "humedad_pct": 54.0,
         "viento_ms": 9.8,
         "viento_dir_deg": 346.0,
-        "racha_ms": 18.9,
-        "presion_hpa": 1018.3,
+        "racha_ms": 19.0,
+        "presion_hpa": 1018.5,
         "precip_mm": 0.0
       },
       {
@@ -442,8 +453,8 @@ var PRONOSTICOS = {
         "humedad_pct": 56.0,
         "viento_ms": 11.1,
         "viento_dir_deg": 337.0,
-        "racha_ms": 19.5,
-        "presion_hpa": 1018.7,
+        "racha_ms": 19.7,
+        "presion_hpa": 1018.9,
         "precip_mm": 0.0
       },
       {
@@ -454,7 +465,7 @@ var PRONOSTICOS = {
         "viento_ms": 11.7,
         "viento_dir_deg": 326.0,
         "racha_ms": 19.3,
-        "presion_hpa": 1018.3,
+        "presion_hpa": 1018.6,
         "precip_mm": 0.0
       },
       {
@@ -464,8 +475,8 @@ var PRONOSTICOS = {
         "humedad_pct": 62.0,
         "viento_ms": 11.6,
         "viento_dir_deg": 318.0,
-        "racha_ms": 19.1,
-        "presion_hpa": 1017.2,
+        "racha_ms": 18.9,
+        "presion_hpa": 1017.7,
         "precip_mm": 0.0
       },
       {
@@ -475,8 +486,8 @@ var PRONOSTICOS = {
         "humedad_pct": 62.0,
         "viento_ms": 10.8,
         "viento_dir_deg": 321.0,
-        "racha_ms": 18.7,
-        "presion_hpa": 1016.1,
+        "racha_ms": 19.4,
+        "presion_hpa": 1016.8,
         "precip_mm": 0.0
       },
       {
@@ -486,8 +497,8 @@ var PRONOSTICOS = {
         "humedad_pct": 60.0,
         "viento_ms": 10.3,
         "viento_dir_deg": 317.0,
-        "racha_ms": 18.7,
-        "presion_hpa": 1015.0,
+        "racha_ms": 19.3,
+        "presion_hpa": 1015.9,
         "precip_mm": 0.0
       },
       {
@@ -497,8 +508,8 @@ var PRONOSTICOS = {
         "humedad_pct": 60.0,
         "viento_ms": 10.3,
         "viento_dir_deg": 312.0,
-        "racha_ms": 19.2,
-        "presion_hpa": 1014.5,
+        "racha_ms": 19.1,
+        "presion_hpa": 1015.3,
         "precip_mm": 0.0
       },
       {
@@ -508,8 +519,8 @@ var PRONOSTICOS = {
         "humedad_pct": 59.0,
         "viento_ms": 9.7,
         "viento_dir_deg": 312.0,
-        "racha_ms": 18.6,
-        "presion_hpa": 1014.6,
+        "racha_ms": 18.1,
+        "presion_hpa": 1015.0,
         "precip_mm": 0.0
       },
       {
@@ -519,8 +530,8 @@ var PRONOSTICOS = {
         "humedad_pct": 60.0,
         "viento_ms": 9.4,
         "viento_dir_deg": 309.0,
-        "racha_ms": 18.8,
-        "presion_hpa": 1014.9,
+        "racha_ms": 18.6,
+        "presion_hpa": 1015.1,
         "precip_mm": 0.0
       },
       {
@@ -530,7 +541,7 @@ var PRONOSTICOS = {
         "humedad_pct": 59.0,
         "viento_ms": 9.7,
         "viento_dir_deg": 312.0,
-        "racha_ms": 18.2,
+        "racha_ms": 18.9,
         "presion_hpa": 1015.5,
         "precip_mm": 0.0
       },
@@ -541,7 +552,7 @@ var PRONOSTICOS = {
         "humedad_pct": 55.0,
         "viento_ms": 10.1,
         "viento_dir_deg": 318.0,
-        "racha_ms": 18.5,
+        "racha_ms": 19.2,
         "presion_hpa": 1016.1,
         "precip_mm": 0.0
       },
@@ -552,8 +563,8 @@ var PRONOSTICOS = {
         "humedad_pct": 52.0,
         "viento_ms": 10.3,
         "viento_dir_deg": 327.0,
-        "racha_ms": 17.8,
-        "presion_hpa": 1016.7,
+        "racha_ms": 19.2,
+        "presion_hpa": 1017.0,
         "precip_mm": 0.0
       },
       {
@@ -563,8 +574,8 @@ var PRONOSTICOS = {
         "humedad_pct": 50.0,
         "viento_ms": 10.2,
         "viento_dir_deg": 336.0,
-        "racha_ms": 17.7,
-        "presion_hpa": 1017.2,
+        "racha_ms": 18.7,
+        "presion_hpa": 1017.6,
         "precip_mm": 0.0
       },
       {
@@ -574,8 +585,8 @@ var PRONOSTICOS = {
         "humedad_pct": 49.0,
         "viento_ms": 9.6,
         "viento_dir_deg": 347.0,
-        "racha_ms": 17.6,
-        "presion_hpa": 1017.5,
+        "racha_ms": 18.0,
+        "presion_hpa": 1017.7,
         "precip_mm": 0.0
       },
       {
@@ -585,8 +596,8 @@ var PRONOSTICOS = {
         "humedad_pct": 48.0,
         "viento_ms": 8.7,
         "viento_dir_deg": 360.0,
-        "racha_ms": 16.7,
-        "presion_hpa": 1016.9,
+        "racha_ms": 17.0,
+        "presion_hpa": 1017.5,
         "precip_mm": 0.0
       },
       {
@@ -597,7 +608,7 @@ var PRONOSTICOS = {
         "viento_ms": 8.4,
         "viento_dir_deg": 8.0,
         "racha_ms": 16.7,
-        "presion_hpa": 1016.4,
+        "presion_hpa": 1017.0,
         "precip_mm": 0.0
       },
       {
@@ -607,8 +618,8 @@ var PRONOSTICOS = {
         "humedad_pct": 49.0,
         "viento_ms": 7.8,
         "viento_dir_deg": 9.0,
-        "racha_ms": 16.0,
-        "presion_hpa": 1015.8,
+        "racha_ms": 15.8,
+        "presion_hpa": 1016.3,
         "precip_mm": 0.0
       },
       {
@@ -618,8 +629,8 @@ var PRONOSTICOS = {
         "humedad_pct": 49.0,
         "viento_ms": 8.0,
         "viento_dir_deg": 6.0,
-        "racha_ms": 15.2,
-        "presion_hpa": 1015.0,
+        "racha_ms": 16.1,
+        "presion_hpa": 1015.3,
         "precip_mm": 0.0
       },
       {
@@ -629,8 +640,8 @@ var PRONOSTICOS = {
         "humedad_pct": 51.0,
         "viento_ms": 7.2,
         "viento_dir_deg": 8.0,
-        "racha_ms": 14.0,
-        "presion_hpa": 1014.3,
+        "racha_ms": 15.6,
+        "presion_hpa": 1014.5,
         "precip_mm": 0.0
       },
       {
@@ -640,8 +651,8 @@ var PRONOSTICOS = {
         "humedad_pct": 53.0,
         "viento_ms": 6.7,
         "viento_dir_deg": 4.0,
-        "racha_ms": 13.7,
-        "presion_hpa": 1014.0,
+        "racha_ms": 15.3,
+        "presion_hpa": 1014.3,
         "precip_mm": 0.0
       },
       {
@@ -651,8 +662,8 @@ var PRONOSTICOS = {
         "humedad_pct": 54.0,
         "viento_ms": 6.5,
         "viento_dir_deg": 359.0,
-        "racha_ms": 13.3,
-        "presion_hpa": 1014.3,
+        "racha_ms": 15.4,
+        "presion_hpa": 1014.5,
         "precip_mm": 0.0
       },
       {
@@ -662,8 +673,8 @@ var PRONOSTICOS = {
         "humedad_pct": 53.0,
         "viento_ms": 6.4,
         "viento_dir_deg": 2.0,
-        "racha_ms": 14.2,
-        "presion_hpa": 1014.8,
+        "racha_ms": 14.3,
+        "presion_hpa": 1015.1,
         "precip_mm": 0.0
       },
       {
@@ -673,8 +684,8 @@ var PRONOSTICOS = {
         "humedad_pct": 59.0,
         "viento_ms": 6.5,
         "viento_dir_deg": 351.0,
-        "racha_ms": 13.2,
-        "presion_hpa": 1015.5,
+        "racha_ms": 14.5,
+        "presion_hpa": 1015.9,
         "precip_mm": 0.0
       },
       {
@@ -684,8 +695,8 @@ var PRONOSTICOS = {
         "humedad_pct": 57.0,
         "viento_ms": 6.9,
         "viento_dir_deg": 343.0,
-        "racha_ms": 12.8,
-        "presion_hpa": 1016.3,
+        "racha_ms": 14.6,
+        "presion_hpa": 1016.5,
         "precip_mm": 0.0
       },
       {
@@ -695,8 +706,8 @@ var PRONOSTICOS = {
         "humedad_pct": 54.0,
         "viento_ms": 8.5,
         "viento_dir_deg": 340.0,
-        "racha_ms": 14.1,
-        "presion_hpa": 1016.8,
+        "racha_ms": 15.6,
+        "presion_hpa": 1017.1,
         "precip_mm": 0.0
       },
       {
@@ -706,8 +717,8 @@ var PRONOSTICOS = {
         "humedad_pct": 56.0,
         "viento_ms": 9.6,
         "viento_dir_deg": 335.0,
-        "racha_ms": 13.4,
-        "presion_hpa": 1016.6,
+        "racha_ms": 14.3,
+        "presion_hpa": 1016.9,
         "precip_mm": 0.0
       },
       {
@@ -717,8 +728,8 @@ var PRONOSTICOS = {
         "humedad_pct": 59.0,
         "viento_ms": 10.3,
         "viento_dir_deg": 329.0,
-        "racha_ms": 12.6,
-        "presion_hpa": 1016.0,
+        "racha_ms": 13.7,
+        "presion_hpa": 1016.7,
         "precip_mm": 0.0
       },
       {
@@ -728,8 +739,8 @@ var PRONOSTICOS = {
         "humedad_pct": 63.0,
         "viento_ms": 9.6,
         "viento_dir_deg": 325.0,
-        "racha_ms": 11.9,
-        "presion_hpa": 1015.1,
+        "racha_ms": 13.2,
+        "presion_hpa": 1015.6,
         "precip_mm": 0.0
       },
       {
@@ -739,8 +750,8 @@ var PRONOSTICOS = {
         "humedad_pct": 62.0,
         "viento_ms": 9.0,
         "viento_dir_deg": 327.0,
-        "racha_ms": 11.0,
-        "presion_hpa": 1013.8,
+        "racha_ms": 12.5,
+        "presion_hpa": 1014.5,
         "precip_mm": 0.0
       },
       {
@@ -750,8 +761,8 @@ var PRONOSTICOS = {
         "humedad_pct": 59.0,
         "viento_ms": 8.1,
         "viento_dir_deg": 328.0,
-        "racha_ms": 10.7,
-        "presion_hpa": 1012.4,
+        "racha_ms": 12.1,
+        "presion_hpa": 1013.1,
         "precip_mm": 0.0
       },
       {
@@ -761,8 +772,8 @@ var PRONOSTICOS = {
         "humedad_pct": 59.0,
         "viento_ms": 8.2,
         "viento_dir_deg": 326.0,
-        "racha_ms": 10.3,
-        "presion_hpa": 1011.8,
+        "racha_ms": 11.8,
+        "presion_hpa": 1012.4,
         "precip_mm": 0.0
       },
       {
@@ -772,8 +783,8 @@ var PRONOSTICOS = {
         "humedad_pct": 58.0,
         "viento_ms": 8.0,
         "viento_dir_deg": 325.0,
-        "racha_ms": 10.7,
-        "presion_hpa": 1011.9,
+        "racha_ms": 11.7,
+        "presion_hpa": 1012.2,
         "precip_mm": 0.0
       },
       {
@@ -783,8 +794,8 @@ var PRONOSTICOS = {
         "humedad_pct": 60.0,
         "viento_ms": 7.1,
         "viento_dir_deg": 324.0,
-        "racha_ms": 12.0,
-        "presion_hpa": 1012.3,
+        "racha_ms": 11.7,
+        "presion_hpa": 1012.5,
         "precip_mm": 0.0
       },
       {
@@ -794,8 +805,8 @@ var PRONOSTICOS = {
         "humedad_pct": 60.0,
         "viento_ms": 7.0,
         "viento_dir_deg": 319.0,
-        "racha_ms": 13.1,
-        "presion_hpa": 1012.9,
+        "racha_ms": 12.3,
+        "presion_hpa": 1013.1,
         "precip_mm": 0.0
       }
     ]
@@ -812,8 +823,8 @@ var PRONOSTICOS = {
         "humedad_pct": 70.0,
         "viento_ms": 11.5,
         "viento_dir_deg": 349.0,
-        "racha_ms": 16.5,
-        "presion_hpa": 1016.9,
+        "racha_ms": 16.8,
+        "presion_hpa": 1016.8,
         "precip_mm": 0.0
       },
       {
@@ -823,7 +834,7 @@ var PRONOSTICOS = {
         "humedad_pct": 71.0,
         "viento_ms": 11.4,
         "viento_dir_deg": 350.0,
-        "racha_ms": 16.6,
+        "racha_ms": 16.9,
         "presion_hpa": 1017.2,
         "precip_mm": 0.0
       },
@@ -834,8 +845,8 @@ var PRONOSTICOS = {
         "humedad_pct": 71.0,
         "viento_ms": 11.0,
         "viento_dir_deg": 349.0,
-        "racha_ms": 16.1,
-        "presion_hpa": 1018.1,
+        "racha_ms": 16.4,
+        "presion_hpa": 1017.9,
         "precip_mm": 0.0
       },
       {
@@ -845,8 +856,8 @@ var PRONOSTICOS = {
         "humedad_pct": 72.0,
         "viento_ms": 11.0,
         "viento_dir_deg": 349.0,
-        "racha_ms": 16.0,
-        "presion_hpa": 1018.8,
+        "racha_ms": 16.2,
+        "presion_hpa": 1018.7,
         "precip_mm": 0.0
       },
       {
@@ -856,8 +867,8 @@ var PRONOSTICOS = {
         "humedad_pct": 74.0,
         "viento_ms": 10.3,
         "viento_dir_deg": 348.0,
-        "racha_ms": 14.8,
-        "presion_hpa": 1018.9,
+        "racha_ms": 15.1,
+        "presion_hpa": 1018.8,
         "precip_mm": 0.0
       },
       {
@@ -867,8 +878,8 @@ var PRONOSTICOS = {
         "humedad_pct": 76.0,
         "viento_ms": 9.9,
         "viento_dir_deg": 348.0,
-        "racha_ms": 14.1,
-        "presion_hpa": 1018.6,
+        "racha_ms": 14.0,
+        "presion_hpa": 1018.5,
         "precip_mm": 0.0
       },
       {
@@ -890,7 +901,7 @@ var PRONOSTICOS = {
         "viento_ms": 9.4,
         "viento_dir_deg": 345.0,
         "racha_ms": 13.5,
-        "presion_hpa": 1017.6,
+        "presion_hpa": 1017.8,
         "precip_mm": 0.0
       },
       {
@@ -900,8 +911,8 @@ var PRONOSTICOS = {
         "humedad_pct": 77.0,
         "viento_ms": 9.3,
         "viento_dir_deg": 345.0,
-        "racha_ms": 13.3,
-        "presion_hpa": 1017.2,
+        "racha_ms": 13.2,
+        "presion_hpa": 1017.3,
         "precip_mm": 0.0
       },
       {
@@ -911,8 +922,8 @@ var PRONOSTICOS = {
         "humedad_pct": 77.0,
         "viento_ms": 9.1,
         "viento_dir_deg": 346.0,
-        "racha_ms": 12.7,
-        "presion_hpa": 1016.7,
+        "racha_ms": 13.0,
+        "presion_hpa": 1016.8,
         "precip_mm": 0.0
       },
       {
@@ -923,7 +934,7 @@ var PRONOSTICOS = {
         "viento_ms": 8.9,
         "viento_dir_deg": 345.0,
         "racha_ms": 12.7,
-        "presion_hpa": 1016.5,
+        "presion_hpa": 1016.6,
         "precip_mm": 0.0
       },
       {
@@ -933,7 +944,7 @@ var PRONOSTICOS = {
         "humedad_pct": 77.0,
         "viento_ms": 8.8,
         "viento_dir_deg": 344.0,
-        "racha_ms": 12.6,
+        "racha_ms": 12.7,
         "presion_hpa": 1016.8,
         "precip_mm": 0.0
       },
@@ -944,7 +955,7 @@ var PRONOSTICOS = {
         "humedad_pct": 77.0,
         "viento_ms": 8.5,
         "viento_dir_deg": 343.0,
-        "racha_ms": 12.1,
+        "racha_ms": 12.2,
         "presion_hpa": 1017.3,
         "precip_mm": 0.0
       },
@@ -955,7 +966,7 @@ var PRONOSTICOS = {
         "humedad_pct": 76.0,
         "viento_ms": 9.1,
         "viento_dir_deg": 344.0,
-        "racha_ms": 13.0,
+        "racha_ms": 13.2,
         "presion_hpa": 1017.8,
         "precip_mm": 0.0
       },
@@ -966,7 +977,7 @@ var PRONOSTICOS = {
         "humedad_pct": 73.0,
         "viento_ms": 9.7,
         "viento_dir_deg": 345.0,
-        "racha_ms": 13.7,
+        "racha_ms": 14.1,
         "presion_hpa": 1018.4,
         "precip_mm": 0.0
       },
@@ -977,8 +988,8 @@ var PRONOSTICOS = {
         "humedad_pct": 67.0,
         "viento_ms": 10.2,
         "viento_dir_deg": 344.0,
-        "racha_ms": 14.0,
-        "presion_hpa": 1018.7,
+        "racha_ms": 14.3,
+        "presion_hpa": 1018.8,
         "precip_mm": 0.0
       },
       {
@@ -989,7 +1000,7 @@ var PRONOSTICOS = {
         "viento_ms": 10.6,
         "viento_dir_deg": 345.0,
         "racha_ms": 14.1,
-        "presion_hpa": 1018.7,
+        "presion_hpa": 1018.6,
         "precip_mm": 0.0
       },
       {
@@ -1010,7 +1021,7 @@ var PRONOSTICOS = {
         "humedad_pct": 49.0,
         "viento_ms": 11.6,
         "viento_dir_deg": 348.0,
-        "racha_ms": 14.9,
+        "racha_ms": 14.5,
         "presion_hpa": 1016.4,
         "precip_mm": 0.0
       },
@@ -1021,7 +1032,7 @@ var PRONOSTICOS = {
         "humedad_pct": 47.0,
         "viento_ms": 11.2,
         "viento_dir_deg": 347.0,
-        "racha_ms": 13.9,
+        "racha_ms": 13.6,
         "presion_hpa": 1014.7,
         "precip_mm": 0.0
       },
@@ -1032,7 +1043,7 @@ var PRONOSTICOS = {
         "humedad_pct": 47.0,
         "viento_ms": 11.0,
         "viento_dir_deg": 346.0,
-        "racha_ms": 13.7,
+        "racha_ms": 13.2,
         "presion_hpa": 1013.2,
         "precip_mm": 0.0
       },
@@ -1043,7 +1054,7 @@ var PRONOSTICOS = {
         "humedad_pct": 50.0,
         "viento_ms": 11.0,
         "viento_dir_deg": 345.0,
-        "racha_ms": 13.6,
+        "racha_ms": 13.5,
         "presion_hpa": 1012.4,
         "precip_mm": 0.0
       },
@@ -1054,8 +1065,8 @@ var PRONOSTICOS = {
         "humedad_pct": 52.0,
         "viento_ms": 11.1,
         "viento_dir_deg": 344.0,
-        "racha_ms": 14.3,
-        "presion_hpa": 1012.3,
+        "racha_ms": 14.2,
+        "presion_hpa": 1012.2,
         "precip_mm": 0.0
       },
       {
@@ -1066,7 +1077,7 @@ var PRONOSTICOS = {
         "viento_ms": 11.1,
         "viento_dir_deg": 343.0,
         "racha_ms": 14.7,
-        "presion_hpa": 1012.7,
+        "presion_hpa": 1012.6,
         "precip_mm": 0.0
       },
       {
@@ -1076,8 +1087,8 @@ var PRONOSTICOS = {
         "humedad_pct": 60.0,
         "viento_ms": 10.8,
         "viento_dir_deg": 344.0,
-        "racha_ms": 14.7,
-        "presion_hpa": 1013.4,
+        "racha_ms": 14.5,
+        "presion_hpa": 1013.2,
         "precip_mm": 0.0
       },
       {
@@ -1088,7 +1099,7 @@ var PRONOSTICOS = {
         "viento_ms": 10.2,
         "viento_dir_deg": 345.0,
         "racha_ms": 14.7,
-        "presion_hpa": 1014.2,
+        "presion_hpa": 1014.0,
         "precip_mm": 0.0
       },
       {
@@ -1098,7 +1109,7 @@ var PRONOSTICOS = {
         "humedad_pct": 63.0,
         "viento_ms": 9.6,
         "viento_dir_deg": 346.0,
-        "racha_ms": 14.5,
+        "racha_ms": 14.4,
         "presion_hpa": 1015.0,
         "precip_mm": 0.0
       },
@@ -1109,7 +1120,7 @@ var PRONOSTICOS = {
         "humedad_pct": 65.0,
         "viento_ms": 9.6,
         "viento_dir_deg": 346.0,
-        "racha_ms": 14.4,
+        "racha_ms": 14.6,
         "presion_hpa": 1015.7,
         "precip_mm": 0.0
       },
@@ -1120,7 +1131,7 @@ var PRONOSTICOS = {
         "humedad_pct": 67.0,
         "viento_ms": 9.6,
         "viento_dir_deg": 345.0,
-        "racha_ms": 15.0,
+        "racha_ms": 15.2,
         "presion_hpa": 1016.0,
         "precip_mm": 0.0
       },
@@ -1131,7 +1142,7 @@ var PRONOSTICOS = {
         "humedad_pct": 67.0,
         "viento_ms": 9.6,
         "viento_dir_deg": 347.0,
-        "racha_ms": 14.8,
+        "racha_ms": 15.1,
         "presion_hpa": 1016.1,
         "precip_mm": 0.0
       },
@@ -1142,8 +1153,8 @@ var PRONOSTICOS = {
         "humedad_pct": 68.0,
         "viento_ms": 9.6,
         "viento_dir_deg": 348.0,
-        "racha_ms": 14.5,
-        "presion_hpa": 1016.1,
+        "racha_ms": 14.8,
+        "presion_hpa": 1016.0,
         "precip_mm": 0.0
       },
       {
@@ -1153,8 +1164,8 @@ var PRONOSTICOS = {
         "humedad_pct": 69.0,
         "viento_ms": 9.7,
         "viento_dir_deg": 347.0,
-        "racha_ms": 14.5,
-        "presion_hpa": 1016.1,
+        "racha_ms": 14.7,
+        "presion_hpa": 1015.9,
         "precip_mm": 0.0
       },
       {
@@ -1164,8 +1175,8 @@ var PRONOSTICOS = {
         "humedad_pct": 71.0,
         "viento_ms": 9.8,
         "viento_dir_deg": 348.0,
-        "racha_ms": 14.9,
-        "presion_hpa": 1015.7,
+        "racha_ms": 14.8,
+        "presion_hpa": 1015.6,
         "precip_mm": 0.0
       },
       {
@@ -1175,7 +1186,7 @@ var PRONOSTICOS = {
         "humedad_pct": 74.0,
         "viento_ms": 9.7,
         "viento_dir_deg": 348.0,
-        "racha_ms": 15.0,
+        "racha_ms": 14.8,
         "presion_hpa": 1015.4,
         "precip_mm": 0.0
       },
@@ -1186,8 +1197,8 @@ var PRONOSTICOS = {
         "humedad_pct": 76.0,
         "viento_ms": 9.7,
         "viento_dir_deg": 346.0,
-        "racha_ms": 15.0,
-        "presion_hpa": 1015.5,
+        "racha_ms": 14.7,
+        "presion_hpa": 1015.7,
         "precip_mm": 0.0
       },
       {
@@ -1197,8 +1208,8 @@ var PRONOSTICOS = {
         "humedad_pct": 76.0,
         "viento_ms": 9.6,
         "viento_dir_deg": 346.0,
-        "racha_ms": 14.7,
-        "presion_hpa": 1016.0,
+        "racha_ms": 14.6,
+        "presion_hpa": 1016.2,
         "precip_mm": 0.0
       },
       {
@@ -1208,8 +1219,8 @@ var PRONOSTICOS = {
         "humedad_pct": 77.0,
         "viento_ms": 9.5,
         "viento_dir_deg": 346.0,
-        "racha_ms": 14.7,
-        "presion_hpa": 1016.5,
+        "racha_ms": 14.6,
+        "presion_hpa": 1016.7,
         "precip_mm": 0.0
       },
       {
@@ -1219,8 +1230,8 @@ var PRONOSTICOS = {
         "humedad_pct": 75.0,
         "viento_ms": 10.1,
         "viento_dir_deg": 348.0,
-        "racha_ms": 16.8,
-        "presion_hpa": 1017.0,
+        "racha_ms": 16.3,
+        "presion_hpa": 1017.2,
         "precip_mm": 0.0
       },
       {
@@ -1230,8 +1241,8 @@ var PRONOSTICOS = {
         "humedad_pct": 73.0,
         "viento_ms": 11.0,
         "viento_dir_deg": 349.0,
-        "racha_ms": 18.1,
-        "presion_hpa": 1017.9,
+        "racha_ms": 18.0,
+        "presion_hpa": 1018.3,
         "precip_mm": 0.0
       },
       {
@@ -1241,8 +1252,8 @@ var PRONOSTICOS = {
         "humedad_pct": 70.0,
         "viento_ms": 11.8,
         "viento_dir_deg": 352.0,
-        "racha_ms": 19.1,
-        "presion_hpa": 1019.0,
+        "racha_ms": 18.7,
+        "presion_hpa": 1019.2,
         "precip_mm": 0.0
       },
       {
@@ -1252,8 +1263,8 @@ var PRONOSTICOS = {
         "humedad_pct": 68.0,
         "viento_ms": 12.5,
         "viento_dir_deg": 353.0,
-        "racha_ms": 20.1,
-        "presion_hpa": 1019.4,
+        "racha_ms": 19.9,
+        "presion_hpa": 1019.6,
         "precip_mm": 0.0
       },
       {
@@ -1263,8 +1274,8 @@ var PRONOSTICOS = {
         "humedad_pct": 67.0,
         "viento_ms": 12.8,
         "viento_dir_deg": 354.0,
-        "racha_ms": 20.9,
-        "presion_hpa": 1018.9,
+        "racha_ms": 20.8,
+        "presion_hpa": 1019.3,
         "precip_mm": 0.0
       },
       {
@@ -1274,8 +1285,8 @@ var PRONOSTICOS = {
         "humedad_pct": 66.0,
         "viento_ms": 13.2,
         "viento_dir_deg": 357.0,
-        "racha_ms": 22.3,
-        "presion_hpa": 1017.9,
+        "racha_ms": 21.8,
+        "presion_hpa": 1018.4,
         "precip_mm": 0.0
       },
       {
@@ -1285,8 +1296,8 @@ var PRONOSTICOS = {
         "humedad_pct": 64.0,
         "viento_ms": 13.4,
         "viento_dir_deg": 357.0,
-        "racha_ms": 21.5,
-        "presion_hpa": 1016.7,
+        "racha_ms": 22.1,
+        "presion_hpa": 1017.2,
         "precip_mm": 0.0
       },
       {
@@ -1296,8 +1307,8 @@ var PRONOSTICOS = {
         "humedad_pct": 65.0,
         "viento_ms": 13.5,
         "viento_dir_deg": 356.0,
-        "racha_ms": 21.1,
-        "presion_hpa": 1015.6,
+        "racha_ms": 21.2,
+        "presion_hpa": 1016.2,
         "precip_mm": 0.0
       },
       {
@@ -1307,8 +1318,8 @@ var PRONOSTICOS = {
         "humedad_pct": 64.0,
         "viento_ms": 13.0,
         "viento_dir_deg": 356.0,
-        "racha_ms": 20.3,
-        "presion_hpa": 1015.0,
+        "racha_ms": 19.5,
+        "presion_hpa": 1015.7,
         "precip_mm": 0.0
       },
       {
@@ -1318,8 +1329,8 @@ var PRONOSTICOS = {
         "humedad_pct": 63.0,
         "viento_ms": 12.4,
         "viento_dir_deg": 356.0,
-        "racha_ms": 19.3,
-        "presion_hpa": 1015.0,
+        "racha_ms": 19.5,
+        "presion_hpa": 1015.5,
         "precip_mm": 0.0
       },
       {
@@ -1329,8 +1340,8 @@ var PRONOSTICOS = {
         "humedad_pct": 64.0,
         "viento_ms": 12.0,
         "viento_dir_deg": 357.0,
-        "racha_ms": 18.5,
-        "presion_hpa": 1015.4,
+        "racha_ms": 18.8,
+        "presion_hpa": 1015.8,
         "precip_mm": 0.0
       },
       {
@@ -1340,8 +1351,8 @@ var PRONOSTICOS = {
         "humedad_pct": 67.0,
         "viento_ms": 11.3,
         "viento_dir_deg": 355.0,
-        "racha_ms": 18.0,
-        "presion_hpa": 1015.7,
+        "racha_ms": 18.2,
+        "presion_hpa": 1015.9,
         "precip_mm": 0.0
       },
       {
@@ -1351,8 +1362,8 @@ var PRONOSTICOS = {
         "humedad_pct": 69.0,
         "viento_ms": 10.9,
         "viento_dir_deg": 353.0,
-        "racha_ms": 17.5,
-        "presion_hpa": 1016.2,
+        "racha_ms": 18.1,
+        "presion_hpa": 1016.4,
         "precip_mm": 0.0
       },
       {
@@ -1362,8 +1373,8 @@ var PRONOSTICOS = {
         "humedad_pct": 69.0,
         "viento_ms": 10.8,
         "viento_dir_deg": 353.0,
-        "racha_ms": 17.1,
-        "presion_hpa": 1016.9,
+        "racha_ms": 17.7,
+        "presion_hpa": 1017.2,
         "precip_mm": 0.0
       },
       {
@@ -1373,8 +1384,8 @@ var PRONOSTICOS = {
         "humedad_pct": 70.0,
         "viento_ms": 10.1,
         "viento_dir_deg": 353.0,
-        "racha_ms": 16.6,
-        "presion_hpa": 1017.3,
+        "racha_ms": 17.2,
+        "presion_hpa": 1017.7,
         "precip_mm": 0.0
       },
       {
@@ -1384,8 +1395,8 @@ var PRONOSTICOS = {
         "humedad_pct": 70.0,
         "viento_ms": 9.7,
         "viento_dir_deg": 354.0,
-        "racha_ms": 16.1,
-        "presion_hpa": 1017.4,
+        "racha_ms": 16.6,
+        "presion_hpa": 1017.7,
         "precip_mm": 0.0
       },
       {
@@ -1395,8 +1406,8 @@ var PRONOSTICOS = {
         "humedad_pct": 71.0,
         "viento_ms": 9.4,
         "viento_dir_deg": 353.0,
-        "racha_ms": 15.8,
-        "presion_hpa": 1016.7,
+        "racha_ms": 15.7,
+        "presion_hpa": 1017.4,
         "precip_mm": 0.0
       },
       {
@@ -1406,8 +1417,8 @@ var PRONOSTICOS = {
         "humedad_pct": 71.0,
         "viento_ms": 9.2,
         "viento_dir_deg": 353.0,
-        "racha_ms": 15.4,
-        "presion_hpa": 1016.1,
+        "racha_ms": 14.9,
+        "presion_hpa": 1016.9,
         "precip_mm": 0.0
       },
       {
@@ -1417,8 +1428,8 @@ var PRONOSTICOS = {
         "humedad_pct": 71.0,
         "viento_ms": 9.0,
         "viento_dir_deg": 352.0,
-        "racha_ms": 14.7,
-        "presion_hpa": 1015.6,
+        "racha_ms": 14.5,
+        "presion_hpa": 1016.1,
         "precip_mm": 0.0
       },
       {
@@ -1428,8 +1439,8 @@ var PRONOSTICOS = {
         "humedad_pct": 71.0,
         "viento_ms": 9.0,
         "viento_dir_deg": 350.0,
-        "racha_ms": 14.3,
-        "presion_hpa": 1014.9,
+        "racha_ms": 13.9,
+        "presion_hpa": 1015.2,
         "precip_mm": 0.0
       },
       {
@@ -1439,8 +1450,8 @@ var PRONOSTICOS = {
         "humedad_pct": 71.0,
         "viento_ms": 8.9,
         "viento_dir_deg": 350.0,
-        "racha_ms": 14.3,
-        "presion_hpa": 1014.1,
+        "racha_ms": 14.0,
+        "presion_hpa": 1014.4,
         "precip_mm": 0.0
       },
       {
@@ -1450,8 +1461,8 @@ var PRONOSTICOS = {
         "humedad_pct": 71.0,
         "viento_ms": 8.8,
         "viento_dir_deg": 350.0,
-        "racha_ms": 14.0,
-        "presion_hpa": 1013.6,
+        "racha_ms": 13.9,
+        "presion_hpa": 1014.0,
         "precip_mm": 0.0
       },
       {
@@ -1461,8 +1472,8 @@ var PRONOSTICOS = {
         "humedad_pct": 71.0,
         "viento_ms": 8.7,
         "viento_dir_deg": 348.0,
-        "racha_ms": 13.5,
-        "presion_hpa": 1013.8,
+        "racha_ms": 13.8,
+        "presion_hpa": 1014.3,
         "precip_mm": 0.0
       },
       {
@@ -1472,8 +1483,8 @@ var PRONOSTICOS = {
         "humedad_pct": 71.0,
         "viento_ms": 8.8,
         "viento_dir_deg": 346.0,
-        "racha_ms": 13.0,
-        "presion_hpa": 1014.3,
+        "racha_ms": 13.5,
+        "presion_hpa": 1014.7,
         "precip_mm": 0.0
       },
       {
@@ -1483,8 +1494,8 @@ var PRONOSTICOS = {
         "humedad_pct": 69.0,
         "viento_ms": 9.5,
         "viento_dir_deg": 346.0,
-        "racha_ms": 14.2,
-        "presion_hpa": 1014.9,
+        "racha_ms": 14.6,
+        "presion_hpa": 1015.4,
         "precip_mm": 0.0
       },
       {
@@ -1495,7 +1506,7 @@ var PRONOSTICOS = {
         "viento_ms": 10.0,
         "viento_dir_deg": 348.0,
         "racha_ms": 15.9,
-        "presion_hpa": 1015.5,
+        "presion_hpa": 1015.9,
         "precip_mm": 0.0
       },
       {
@@ -1505,8 +1516,8 @@ var PRONOSTICOS = {
         "humedad_pct": 63.0,
         "viento_ms": 10.8,
         "viento_dir_deg": 348.0,
-        "racha_ms": 16.5,
-        "presion_hpa": 1015.9,
+        "racha_ms": 16.4,
+        "presion_hpa": 1016.4,
         "precip_mm": 0.0
       },
       {
@@ -1516,8 +1527,8 @@ var PRONOSTICOS = {
         "humedad_pct": 60.0,
         "viento_ms": 11.2,
         "viento_dir_deg": 348.0,
-        "racha_ms": 16.3,
-        "presion_hpa": 1015.7,
+        "racha_ms": 16.9,
+        "presion_hpa": 1016.1,
         "precip_mm": 0.0
       },
       {
@@ -1527,8 +1538,8 @@ var PRONOSTICOS = {
         "humedad_pct": 56.0,
         "viento_ms": 11.7,
         "viento_dir_deg": 350.0,
-        "racha_ms": 16.6,
-        "presion_hpa": 1015.1,
+        "racha_ms": 17.6,
+        "presion_hpa": 1015.7,
         "precip_mm": 0.0
       },
       {
@@ -1538,8 +1549,8 @@ var PRONOSTICOS = {
         "humedad_pct": 55.0,
         "viento_ms": 12.5,
         "viento_dir_deg": 351.0,
-        "racha_ms": 17.6,
-        "presion_hpa": 1014.1,
+        "racha_ms": 18.1,
+        "presion_hpa": 1014.7,
         "precip_mm": 0.0
       },
       {
@@ -1549,8 +1560,8 @@ var PRONOSTICOS = {
         "humedad_pct": 56.0,
         "viento_ms": 12.0,
         "viento_dir_deg": 350.0,
-        "racha_ms": 16.5,
-        "presion_hpa": 1013.1,
+        "racha_ms": 17.3,
+        "presion_hpa": 1013.6,
         "precip_mm": 0.0
       },
       {
@@ -1560,8 +1571,8 @@ var PRONOSTICOS = {
         "humedad_pct": 57.0,
         "viento_ms": 11.6,
         "viento_dir_deg": 349.0,
-        "racha_ms": 15.6,
-        "presion_hpa": 1011.9,
+        "racha_ms": 16.1,
+        "presion_hpa": 1012.3,
         "precip_mm": 0.0
       },
       {
@@ -1571,8 +1582,8 @@ var PRONOSTICOS = {
         "humedad_pct": 58.0,
         "viento_ms": 10.9,
         "viento_dir_deg": 348.0,
-        "racha_ms": 14.8,
-        "presion_hpa": 1011.2,
+        "racha_ms": 15.0,
+        "presion_hpa": 1011.5,
         "precip_mm": 0.0
       },
       {
@@ -1582,8 +1593,8 @@ var PRONOSTICOS = {
         "humedad_pct": 60.0,
         "viento_ms": 10.4,
         "viento_dir_deg": 348.0,
-        "racha_ms": 14.3,
-        "presion_hpa": 1011.0,
+        "racha_ms": 14.5,
+        "presion_hpa": 1011.3,
         "precip_mm": 0.0
       },
       {
@@ -1593,8 +1604,8 @@ var PRONOSTICOS = {
         "humedad_pct": 64.0,
         "viento_ms": 10.1,
         "viento_dir_deg": 347.0,
-        "racha_ms": 13.6,
-        "presion_hpa": 1011.2,
+        "racha_ms": 14.2,
+        "presion_hpa": 1011.8,
         "precip_mm": 0.0
       },
       {
@@ -1604,8 +1615,8 @@ var PRONOSTICOS = {
         "humedad_pct": 68.0,
         "viento_ms": 9.7,
         "viento_dir_deg": 347.0,
-        "racha_ms": 13.1,
-        "presion_hpa": 1011.8,
+        "racha_ms": 13.8,
+        "presion_hpa": 1012.4,
         "precip_mm": 0.0
       }
     ]
@@ -1622,7 +1633,7 @@ var PRONOSTICOS = {
         "humedad_pct": 73.0,
         "viento_ms": 13.3,
         "viento_dir_deg": 346.0,
-        "racha_ms": 17.5,
+        "racha_ms": 17.8,
         "presion_hpa": 1017.0,
         "precip_mm": 0.0
       },
@@ -1633,7 +1644,7 @@ var PRONOSTICOS = {
         "humedad_pct": 72.0,
         "viento_ms": 13.4,
         "viento_dir_deg": 345.0,
-        "racha_ms": 17.5,
+        "racha_ms": 17.7,
         "presion_hpa": 1017.6,
         "precip_mm": 0.0
       },
@@ -1644,7 +1655,7 @@ var PRONOSTICOS = {
         "humedad_pct": 71.0,
         "viento_ms": 13.2,
         "viento_dir_deg": 344.0,
-        "racha_ms": 17.5,
+        "racha_ms": 17.2,
         "presion_hpa": 1018.4,
         "precip_mm": 0.0
       },
@@ -1655,8 +1666,8 @@ var PRONOSTICOS = {
         "humedad_pct": 69.0,
         "viento_ms": 13.0,
         "viento_dir_deg": 343.0,
-        "racha_ms": 16.9,
-        "presion_hpa": 1019.1,
+        "racha_ms": 17.0,
+        "presion_hpa": 1018.9,
         "precip_mm": 0.0
       },
       {
@@ -1667,7 +1678,7 @@ var PRONOSTICOS = {
         "viento_ms": 12.9,
         "viento_dir_deg": 342.0,
         "racha_ms": 16.6,
-        "presion_hpa": 1019.1,
+        "presion_hpa": 1019.0,
         "precip_mm": 0.0
       },
       {
@@ -1677,8 +1688,8 @@ var PRONOSTICOS = {
         "humedad_pct": 65.0,
         "viento_ms": 13.3,
         "viento_dir_deg": 343.0,
-        "racha_ms": 16.1,
-        "presion_hpa": 1018.8,
+        "racha_ms": 16.4,
+        "presion_hpa": 1018.6,
         "precip_mm": 0.0
       },
       {
@@ -1688,8 +1699,8 @@ var PRONOSTICOS = {
         "humedad_pct": 64.0,
         "viento_ms": 12.9,
         "viento_dir_deg": 347.0,
-        "racha_ms": 15.4,
-        "presion_hpa": 1018.1,
+        "racha_ms": 15.5,
+        "presion_hpa": 1018.2,
         "precip_mm": 0.0
       },
       {
@@ -1700,7 +1711,7 @@ var PRONOSTICOS = {
         "viento_ms": 12.4,
         "viento_dir_deg": 345.0,
         "racha_ms": 14.9,
-        "presion_hpa": 1017.7,
+        "presion_hpa": 1017.8,
         "precip_mm": 0.0
       },
       {
@@ -1710,8 +1721,8 @@ var PRONOSTICOS = {
         "humedad_pct": 63.0,
         "viento_ms": 11.1,
         "viento_dir_deg": 346.0,
-        "racha_ms": 14.0,
-        "presion_hpa": 1017.1,
+        "racha_ms": 13.9,
+        "presion_hpa": 1017.2,
         "precip_mm": 0.0
       },
       {
@@ -1721,8 +1732,8 @@ var PRONOSTICOS = {
         "humedad_pct": 65.0,
         "viento_ms": 10.2,
         "viento_dir_deg": 348.0,
-        "racha_ms": 13.4,
-        "presion_hpa": 1016.6,
+        "racha_ms": 13.0,
+        "presion_hpa": 1016.5,
         "precip_mm": 0.0
       },
       {
@@ -1732,7 +1743,7 @@ var PRONOSTICOS = {
         "humedad_pct": 67.0,
         "viento_ms": 10.1,
         "viento_dir_deg": 349.0,
-        "racha_ms": 13.1,
+        "racha_ms": 13.0,
         "presion_hpa": 1016.5,
         "precip_mm": 0.0
       },
@@ -1754,7 +1765,7 @@ var PRONOSTICOS = {
         "humedad_pct": 66.0,
         "viento_ms": 9.6,
         "viento_dir_deg": 348.0,
-        "racha_ms": 12.1,
+        "racha_ms": 12.0,
         "presion_hpa": 1017.1,
         "precip_mm": 0.0
       },
@@ -1765,7 +1776,7 @@ var PRONOSTICOS = {
         "humedad_pct": 72.0,
         "viento_ms": 8.7,
         "viento_dir_deg": 345.0,
-        "racha_ms": 11.7,
+        "racha_ms": 11.5,
         "presion_hpa": 1017.7,
         "precip_mm": 0.0
       },
@@ -1776,8 +1787,8 @@ var PRONOSTICOS = {
         "humedad_pct": 70.0,
         "viento_ms": 8.3,
         "viento_dir_deg": 343.0,
-        "racha_ms": 10.6,
-        "presion_hpa": 1018.1,
+        "racha_ms": 10.8,
+        "presion_hpa": 1018.2,
         "precip_mm": 0.0
       },
       {
@@ -1788,7 +1799,7 @@ var PRONOSTICOS = {
         "viento_ms": 9.5,
         "viento_dir_deg": 349.0,
         "racha_ms": 11.4,
-        "presion_hpa": 1018.3,
+        "presion_hpa": 1018.4,
         "precip_mm": 0.0
       },
       {
@@ -1810,7 +1821,7 @@ var PRONOSTICOS = {
         "viento_ms": 8.6,
         "viento_dir_deg": 357.0,
         "racha_ms": 10.3,
-        "presion_hpa": 1017.0,
+        "presion_hpa": 1017.2,
         "precip_mm": 0.0
       },
       {
@@ -1832,7 +1843,7 @@ var PRONOSTICOS = {
         "viento_ms": 7.6,
         "viento_dir_deg": 2.0,
         "racha_ms": 9.2,
-        "presion_hpa": 1013.9,
+        "presion_hpa": 1014.0,
         "precip_mm": 0.0
       },
       {
@@ -1843,7 +1854,7 @@ var PRONOSTICOS = {
         "viento_ms": 7.6,
         "viento_dir_deg": 9.0,
         "racha_ms": 9.1,
-        "presion_hpa": 1012.3,
+        "presion_hpa": 1012.4,
         "precip_mm": 0.0
       },
       {
@@ -1865,7 +1876,7 @@ var PRONOSTICOS = {
         "viento_ms": 9.0,
         "viento_dir_deg": 14.0,
         "racha_ms": 10.7,
-        "presion_hpa": 1011.6,
+        "presion_hpa": 1011.5,
         "precip_mm": 0.0
       },
       {
@@ -1876,7 +1887,7 @@ var PRONOSTICOS = {
         "viento_ms": 9.4,
         "viento_dir_deg": 10.0,
         "racha_ms": 11.3,
-        "presion_hpa": 1012.3,
+        "presion_hpa": 1012.1,
         "precip_mm": 0.0
       },
       {
@@ -1887,7 +1898,7 @@ var PRONOSTICOS = {
         "viento_ms": 9.3,
         "viento_dir_deg": 6.0,
         "racha_ms": 11.2,
-        "presion_hpa": 1013.2,
+        "presion_hpa": 1013.0,
         "precip_mm": 0.0
       },
       {
@@ -1897,8 +1908,8 @@ var PRONOSTICOS = {
         "humedad_pct": 75.0,
         "viento_ms": 8.9,
         "viento_dir_deg": 359.0,
-        "racha_ms": 11.1,
-        "presion_hpa": 1014.1,
+        "racha_ms": 11.0,
+        "presion_hpa": 1013.9,
         "precip_mm": 0.0
       },
       {
@@ -1908,8 +1919,8 @@ var PRONOSTICOS = {
         "humedad_pct": 79.0,
         "viento_ms": 8.3,
         "viento_dir_deg": 355.0,
-        "racha_ms": 11.1,
-        "presion_hpa": 1015.1,
+        "racha_ms": 11.0,
+        "presion_hpa": 1015.0,
         "precip_mm": 0.0
       },
       {
@@ -1919,8 +1930,8 @@ var PRONOSTICOS = {
         "humedad_pct": 81.0,
         "viento_ms": 8.6,
         "viento_dir_deg": 353.0,
-        "racha_ms": 11.9,
-        "presion_hpa": 1016.0,
+        "racha_ms": 11.8,
+        "presion_hpa": 1015.9,
         "precip_mm": 0.0
       },
       {
@@ -1930,8 +1941,8 @@ var PRONOSTICOS = {
         "humedad_pct": 81.0,
         "viento_ms": 8.8,
         "viento_dir_deg": 352.0,
-        "racha_ms": 12.6,
-        "presion_hpa": 1016.3,
+        "racha_ms": 12.7,
+        "presion_hpa": 1016.2,
         "precip_mm": 0.0
       },
       {
@@ -1941,7 +1952,7 @@ var PRONOSTICOS = {
         "humedad_pct": 80.0,
         "viento_ms": 8.9,
         "viento_dir_deg": 352.0,
-        "racha_ms": 13.5,
+        "racha_ms": 13.3,
         "presion_hpa": 1016.2,
         "precip_mm": 0.0
       },
@@ -1953,7 +1964,7 @@ var PRONOSTICOS = {
         "viento_ms": 9.9,
         "viento_dir_deg": 352.0,
         "racha_ms": 15.2,
-        "presion_hpa": 1016.0,
+        "presion_hpa": 1015.9,
         "precip_mm": 0.0
       },
       {
@@ -1963,7 +1974,7 @@ var PRONOSTICOS = {
         "humedad_pct": 65.0,
         "viento_ms": 11.7,
         "viento_dir_deg": 350.0,
-        "racha_ms": 16.3,
+        "racha_ms": 16.5,
         "presion_hpa": 1015.6,
         "precip_mm": 0.0
       },
@@ -1974,7 +1985,7 @@ var PRONOSTICOS = {
         "humedad_pct": 62.0,
         "viento_ms": 11.6,
         "viento_dir_deg": 347.0,
-        "racha_ms": 16.4,
+        "racha_ms": 16.5,
         "presion_hpa": 1015.0,
         "precip_mm": 0.0
       },
@@ -1985,8 +1996,8 @@ var PRONOSTICOS = {
         "humedad_pct": 60.0,
         "viento_ms": 11.4,
         "viento_dir_deg": 344.0,
-        "racha_ms": 16.0,
-        "presion_hpa": 1014.4,
+        "racha_ms": 16.3,
+        "presion_hpa": 1014.5,
         "precip_mm": 0.0
       },
       {
@@ -1996,8 +2007,8 @@ var PRONOSTICOS = {
         "humedad_pct": 62.0,
         "viento_ms": 10.0,
         "viento_dir_deg": 344.0,
-        "racha_ms": 15.7,
-        "presion_hpa": 1014.2,
+        "racha_ms": 15.6,
+        "presion_hpa": 1014.4,
         "precip_mm": 0.0
       },
       {
@@ -2007,8 +2018,8 @@ var PRONOSTICOS = {
         "humedad_pct": 65.0,
         "viento_ms": 8.6,
         "viento_dir_deg": 345.0,
-        "racha_ms": 15.7,
-        "presion_hpa": 1014.6,
+        "racha_ms": 14.7,
+        "presion_hpa": 1014.8,
         "precip_mm": 0.0
       },
       {
@@ -2018,8 +2029,8 @@ var PRONOSTICOS = {
         "humedad_pct": 66.0,
         "viento_ms": 8.9,
         "viento_dir_deg": 344.0,
-        "racha_ms": 16.3,
-        "presion_hpa": 1015.0,
+        "racha_ms": 15.2,
+        "presion_hpa": 1015.3,
         "precip_mm": 0.0
       },
       {
@@ -2029,8 +2040,8 @@ var PRONOSTICOS = {
         "humedad_pct": 66.0,
         "viento_ms": 10.2,
         "viento_dir_deg": 345.0,
-        "racha_ms": 17.3,
-        "presion_hpa": 1015.4,
+        "racha_ms": 16.7,
+        "presion_hpa": 1015.7,
         "precip_mm": 0.0
       },
       {
@@ -2040,8 +2051,8 @@ var PRONOSTICOS = {
         "humedad_pct": 62.0,
         "viento_ms": 11.8,
         "viento_dir_deg": 346.0,
-        "racha_ms": 17.7,
-        "presion_hpa": 1016.1,
+        "racha_ms": 17.5,
+        "presion_hpa": 1016.5,
         "precip_mm": 0.0
       },
       {
@@ -2051,8 +2062,8 @@ var PRONOSTICOS = {
         "humedad_pct": 61.0,
         "viento_ms": 11.7,
         "viento_dir_deg": 350.0,
-        "racha_ms": 17.6,
-        "presion_hpa": 1017.0,
+        "racha_ms": 17.7,
+        "presion_hpa": 1017.2,
         "precip_mm": 0.0
       },
       {
@@ -2062,8 +2073,8 @@ var PRONOSTICOS = {
         "humedad_pct": 63.0,
         "viento_ms": 13.1,
         "viento_dir_deg": 353.0,
-        "racha_ms": 18.1,
-        "presion_hpa": 1017.3,
+        "racha_ms": 18.3,
+        "presion_hpa": 1017.5,
         "precip_mm": 0.0
       },
       {
@@ -2074,7 +2085,7 @@ var PRONOSTICOS = {
         "viento_ms": 13.2,
         "viento_dir_deg": 353.0,
         "racha_ms": 17.9,
-        "presion_hpa": 1016.8,
+        "presion_hpa": 1017.1,
         "precip_mm": 0.0
       },
       {
@@ -2084,8 +2095,8 @@ var PRONOSTICOS = {
         "humedad_pct": 69.0,
         "viento_ms": 13.1,
         "viento_dir_deg": 354.0,
-        "racha_ms": 17.8,
-        "presion_hpa": 1015.6,
+        "racha_ms": 17.6,
+        "presion_hpa": 1016.1,
         "precip_mm": 0.0
       },
       {
@@ -2095,8 +2106,8 @@ var PRONOSTICOS = {
         "humedad_pct": 68.0,
         "viento_ms": 13.3,
         "viento_dir_deg": 358.0,
-        "racha_ms": 17.4,
-        "presion_hpa": 1014.5,
+        "racha_ms": 18.0,
+        "presion_hpa": 1015.2,
         "precip_mm": 0.0
       },
       {
@@ -2106,8 +2117,8 @@ var PRONOSTICOS = {
         "humedad_pct": 66.0,
         "viento_ms": 13.8,
         "viento_dir_deg": 355.0,
-        "racha_ms": 17.4,
-        "presion_hpa": 1013.5,
+        "racha_ms": 17.9,
+        "presion_hpa": 1014.4,
         "precip_mm": 0.0
       },
       {
@@ -2117,8 +2128,8 @@ var PRONOSTICOS = {
         "humedad_pct": 66.0,
         "viento_ms": 13.7,
         "viento_dir_deg": 351.0,
-        "racha_ms": 17.9,
-        "presion_hpa": 1013.0,
+        "racha_ms": 17.8,
+        "presion_hpa": 1013.8,
         "precip_mm": 0.0
       },
       {
@@ -2128,8 +2139,8 @@ var PRONOSTICOS = {
         "humedad_pct": 64.0,
         "viento_ms": 12.6,
         "viento_dir_deg": 352.0,
-        "racha_ms": 17.3,
-        "presion_hpa": 1013.2,
+        "racha_ms": 16.8,
+        "presion_hpa": 1013.6,
         "precip_mm": 0.0
       },
       {
@@ -2139,8 +2150,8 @@ var PRONOSTICOS = {
         "humedad_pct": 65.0,
         "viento_ms": 12.1,
         "viento_dir_deg": 350.0,
-        "racha_ms": 17.5,
-        "presion_hpa": 1013.5,
+        "racha_ms": 17.3,
+        "presion_hpa": 1013.7,
         "precip_mm": 0.0
       },
       {
@@ -2150,7 +2161,7 @@ var PRONOSTICOS = {
         "humedad_pct": 67.0,
         "viento_ms": 12.0,
         "viento_dir_deg": 354.0,
-        "racha_ms": 16.9,
+        "racha_ms": 17.6,
         "presion_hpa": 1014.2,
         "precip_mm": 0.0
       },
@@ -2161,7 +2172,7 @@ var PRONOSTICOS = {
         "humedad_pct": 67.0,
         "viento_ms": 11.9,
         "viento_dir_deg": 350.0,
-        "racha_ms": 17.2,
+        "racha_ms": 17.9,
         "presion_hpa": 1014.8,
         "precip_mm": 0.0
       },
@@ -2172,8 +2183,8 @@ var PRONOSTICOS = {
         "humedad_pct": 66.0,
         "viento_ms": 11.7,
         "viento_dir_deg": 348.0,
-        "racha_ms": 16.6,
-        "presion_hpa": 1015.4,
+        "racha_ms": 17.9,
+        "presion_hpa": 1015.7,
         "precip_mm": 0.0
       },
       {
@@ -2183,8 +2194,8 @@ var PRONOSTICOS = {
         "humedad_pct": 64.0,
         "viento_ms": 11.7,
         "viento_dir_deg": 344.0,
-        "racha_ms": 16.5,
-        "presion_hpa": 1015.9,
+        "racha_ms": 17.4,
+        "presion_hpa": 1016.3,
         "precip_mm": 0.0
       },
       {
@@ -2194,8 +2205,8 @@ var PRONOSTICOS = {
         "humedad_pct": 63.0,
         "viento_ms": 11.3,
         "viento_dir_deg": 342.0,
-        "racha_ms": 16.4,
-        "presion_hpa": 1016.2,
+        "racha_ms": 16.7,
+        "presion_hpa": 1016.4,
         "precip_mm": 0.0
       },
       {
@@ -2205,8 +2216,8 @@ var PRONOSTICOS = {
         "humedad_pct": 62.0,
         "viento_ms": 10.2,
         "viento_dir_deg": 343.0,
-        "racha_ms": 15.5,
-        "presion_hpa": 1015.6,
+        "racha_ms": 15.8,
+        "presion_hpa": 1016.2,
         "precip_mm": 0.0
       },
       {
@@ -2217,7 +2228,7 @@ var PRONOSTICOS = {
         "viento_ms": 10.0,
         "viento_dir_deg": 342.0,
         "racha_ms": 15.5,
-        "presion_hpa": 1015.1,
+        "presion_hpa": 1015.7,
         "precip_mm": 0.0
       },
       {
@@ -2227,8 +2238,8 @@ var PRONOSTICOS = {
         "humedad_pct": 61.0,
         "viento_ms": 9.3,
         "viento_dir_deg": 342.0,
-        "racha_ms": 14.9,
-        "presion_hpa": 1014.5,
+        "racha_ms": 14.7,
+        "presion_hpa": 1015.0,
         "precip_mm": 0.0
       },
       {
@@ -2238,8 +2249,8 @@ var PRONOSTICOS = {
         "humedad_pct": 61.0,
         "viento_ms": 9.9,
         "viento_dir_deg": 339.0,
-        "racha_ms": 14.1,
-        "presion_hpa": 1013.8,
+        "racha_ms": 15.0,
+        "presion_hpa": 1014.1,
         "precip_mm": 0.0
       },
       {
@@ -2249,8 +2260,8 @@ var PRONOSTICOS = {
         "humedad_pct": 61.0,
         "viento_ms": 9.1,
         "viento_dir_deg": 341.0,
-        "racha_ms": 13.0,
-        "presion_hpa": 1013.1,
+        "racha_ms": 14.5,
+        "presion_hpa": 1013.3,
         "precip_mm": 0.0
       },
       {
@@ -2260,8 +2271,8 @@ var PRONOSTICOS = {
         "humedad_pct": 63.0,
         "viento_ms": 8.7,
         "viento_dir_deg": 336.0,
-        "racha_ms": 12.7,
-        "presion_hpa": 1012.9,
+        "racha_ms": 14.2,
+        "presion_hpa": 1013.2,
         "precip_mm": 0.0
       },
       {
@@ -2271,8 +2282,8 @@ var PRONOSTICOS = {
         "humedad_pct": 62.0,
         "viento_ms": 8.9,
         "viento_dir_deg": 331.0,
-        "racha_ms": 12.4,
-        "presion_hpa": 1013.2,
+        "racha_ms": 14.3,
+        "presion_hpa": 1013.4,
         "precip_mm": 0.0
       },
       {
@@ -2282,8 +2293,8 @@ var PRONOSTICOS = {
         "humedad_pct": 61.0,
         "viento_ms": 8.4,
         "viento_dir_deg": 333.0,
-        "racha_ms": 13.2,
-        "presion_hpa": 1013.8,
+        "racha_ms": 13.3,
+        "presion_hpa": 1014.1,
         "precip_mm": 0.0
       },
       {
@@ -2293,8 +2304,8 @@ var PRONOSTICOS = {
         "humedad_pct": 67.0,
         "viento_ms": 8.1,
         "viento_dir_deg": 332.0,
-        "racha_ms": 12.3,
-        "presion_hpa": 1014.4,
+        "racha_ms": 13.5,
+        "presion_hpa": 1014.8,
         "precip_mm": 0.0
       },
       {
@@ -2304,8 +2315,8 @@ var PRONOSTICOS = {
         "humedad_pct": 64.0,
         "viento_ms": 8.1,
         "viento_dir_deg": 335.0,
-        "racha_ms": 11.9,
-        "presion_hpa": 1015.1,
+        "racha_ms": 13.6,
+        "presion_hpa": 1015.3,
         "precip_mm": 0.0
       },
       {
@@ -2315,8 +2326,8 @@ var PRONOSTICOS = {
         "humedad_pct": 61.0,
         "viento_ms": 10.0,
         "viento_dir_deg": 344.0,
-        "racha_ms": 13.1,
-        "presion_hpa": 1015.5,
+        "racha_ms": 14.5,
+        "presion_hpa": 1015.8,
         "precip_mm": 0.0
       },
       {
@@ -2326,8 +2337,8 @@ var PRONOSTICOS = {
         "humedad_pct": 62.0,
         "viento_ms": 11.0,
         "viento_dir_deg": 351.0,
-        "racha_ms": 13.2,
-        "presion_hpa": 1015.2,
+        "racha_ms": 13.3,
+        "presion_hpa": 1015.5,
         "precip_mm": 0.0
       },
       {
@@ -2338,7 +2349,7 @@ var PRONOSTICOS = {
         "viento_ms": 11.4,
         "viento_dir_deg": 356.0,
         "racha_ms": 13.7,
-        "presion_hpa": 1014.5,
+        "presion_hpa": 1015.2,
         "precip_mm": 0.0
       },
       {
@@ -2349,7 +2360,7 @@ var PRONOSTICOS = {
         "viento_ms": 10.7,
         "viento_dir_deg": 2.0,
         "racha_ms": 12.9,
-        "presion_hpa": 1013.5,
+        "presion_hpa": 1014.0,
         "precip_mm": 0.0
       },
       {
@@ -2360,7 +2371,7 @@ var PRONOSTICOS = {
         "viento_ms": 11.1,
         "viento_dir_deg": 4.0,
         "racha_ms": 13.3,
-        "presion_hpa": 1012.2,
+        "presion_hpa": 1012.9,
         "precip_mm": 0.0
       },
       {
@@ -2371,7 +2382,7 @@ var PRONOSTICOS = {
         "viento_ms": 11.1,
         "viento_dir_deg": 6.0,
         "racha_ms": 13.3,
-        "presion_hpa": 1010.9,
+        "presion_hpa": 1011.6,
         "precip_mm": 0.0
       },
       {
@@ -2382,7 +2393,7 @@ var PRONOSTICOS = {
         "viento_ms": 11.0,
         "viento_dir_deg": 5.0,
         "racha_ms": 13.2,
-        "presion_hpa": 1010.3,
+        "presion_hpa": 1010.9,
         "precip_mm": 0.0
       },
       {
@@ -2393,7 +2404,7 @@ var PRONOSTICOS = {
         "viento_ms": 10.4,
         "viento_dir_deg": 5.0,
         "racha_ms": 12.5,
-        "presion_hpa": 1010.5,
+        "presion_hpa": 1010.8,
         "precip_mm": 0.0
       },
       {
@@ -2403,8 +2414,8 @@ var PRONOSTICOS = {
         "humedad_pct": 65.0,
         "viento_ms": 8.9,
         "viento_dir_deg": 5.0,
-        "racha_ms": 11.2,
-        "presion_hpa": 1010.9,
+        "racha_ms": 10.9,
+        "presion_hpa": 1011.1,
         "precip_mm": 0.0
       },
       {
@@ -2414,8 +2425,8 @@ var PRONOSTICOS = {
         "humedad_pct": 68.0,
         "viento_ms": 8.3,
         "viento_dir_deg": 1.0,
-        "racha_ms": 12.2,
-        "presion_hpa": 1011.6,
+        "racha_ms": 11.4,
+        "presion_hpa": 1011.8,
         "precip_mm": 0.0
       }
     ]
