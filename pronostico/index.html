@@ -36,7 +36,7 @@
   }
 
   .wrap {
-    max-width: 1060px;
+    max-width: 720px;
     margin: 0 auto;
   }
 
@@ -130,7 +130,6 @@
   }
 
   .rosa-viento { width: 180px; height: 180px; }
-  .compas-contenedor > div { white-space: nowrap; }
 
   .compas-contenedor {
     display: flex;
@@ -209,14 +208,6 @@
   svg text { font-family: 'JetBrains Mono', monospace; fill: var(--text-dim); }
 
   .linea-temp { fill: none; stroke: #E8A33D; stroke-width: 2; }
-  .linea-rocio { fill: none; stroke: #7FD18B; stroke-width: 2; stroke-dasharray: 5 3; }
-  .lectura.rocio .valor { color: #7FD18B; }
-  .depresion { font-size: 0.62rem; color: var(--text-dim); margin-top: 4px; }
-  table.tabla-pronostico td.col-rocio { color: #7FD18B; }
-  .ver-respaldada { color: #6FB8E0; font-weight: 600; }
-  .ver-posible { color: #E8A33D; }
-  .ver-dudosa { color: #C97B7B; }
-  .ver-saturado { color: #7FD18B; }
   .linea-viento { fill: none; stroke: var(--wind); stroke-width: 2; }
 
   .leyenda-grafico {
@@ -242,7 +233,6 @@
     overflow-x: auto;
   }
 
-  @media (min-width: 900px) { .tabla-caja::after { display: none; } }
   .tabla-caja::after {
     content: '';
     position: absolute;
@@ -255,7 +245,7 @@
 
   table.tabla-pronostico {
     width: 100%;
-    min-width: 680px;
+    min-width: 560px;
     border-collapse: collapse;
     font-size: 0.82rem;
   }
@@ -344,7 +334,6 @@
       <div class="lecturas">
         <div class="lectura"><div class="etiqueta">Temperatura</div><div class="valor num" id="lectura-temp">—<span class="unidad">°C</span></div></div>
         <div class="lectura"><div class="etiqueta">Humedad</div><div class="valor num" id="lectura-humedad">—<span class="unidad">%</span></div></div>
-        <div class="lectura rocio"><div class="etiqueta">Punto de rocío</div><div class="valor num" id="lectura-rocio">—<span class="unidad">°C</span></div><div class="depresion" id="lectura-depresion"></div></div>
         <div class="lectura viento"><div class="etiqueta">Viento</div><div class="valor num" id="lectura-viento">—</div></div>
         <div class="lectura racha"><div class="etiqueta">Racha</div><div class="valor num" id="lectura-racha">—</div></div>
         <div class="lectura"><div class="etiqueta">Presión</div><div class="valor num" id="lectura-presion">—<span class="unidad">hPa</span></div></div>
@@ -358,7 +347,6 @@
       <svg id="grafico-72h" viewBox="0 0 640 220" width="100%"></svg>
       <div class="leyenda-grafico">
         <div class="leyenda-item"><span class="leyenda-punto" style="background:#E8A33D"></span>Temperatura (°C)</div>
-        <div class="leyenda-item"><span class="leyenda-punto" style="background:#7FD18B"></span>Punto de rocío (°C)</div>
         <div class="leyenda-item"><span class="leyenda-punto" style="background:#3FB8AF"></span>Viento (km/h)</div>
       </div>
     </div>
@@ -400,33 +388,6 @@ function direccionATexto(deg) {
   return puntos[idx];
 }
 
-// Punto de rocío con la fórmula de Magnus (coeficientes de Sonntag/WMO:
-// 17.62 y 243.12 °C). Se calcula con la temperatura y humedad ya corregidas.
-function puntoRocio(tempC, humedadPct) {
-  if (tempC === null || tempC === undefined || !humedadPct || humedadPct <= 0) return null;
-  const g = Math.log(humedadPct / 100) + (17.62 * tempC) / (243.12 + tempC);
-  return (243.12 * g) / (17.62 - g);
-}
-
-// Umbrales de la verificación de lluvia (T − Td, en °C). Ajustables cuando
-// se calibren contra los registros de las estaciones.
-const UMBRAL_LLUVIA_MM = 0.1;
-const DEP_RESPALDADA = 3;
-const DEP_POSIBLE = 6;
-const DEP_SATURADO = 2;
-
-function verificarLluvia(precipMm, depresion) {
-  if (depresion === null) return { texto: '—', clase: '' };
-  const hayLluvia = (precipMm ?? 0) >= UMBRAL_LLUVIA_MM;
-  if (hayLluvia) {
-    if (depresion <= DEP_RESPALDADA) return { texto: 'Respaldada', clase: 'ver-respaldada' };
-    if (depresion <= DEP_POSIBLE) return { texto: 'Posible', clase: 'ver-posible' };
-    return { texto: 'Dudosa', clase: 'ver-dudosa' };
-  }
-  if (depresion <= DEP_SATURADO) return { texto: 'Casi saturado', clase: 'ver-saturado' };
-  return { texto: '—', clase: '' };
-}
-
 function construirTablaPronostico(registros, indiceActual = 0) {
   const tabla = document.getElementById('tabla-pronostico');
   let filas = `
@@ -434,8 +395,6 @@ function construirTablaPronostico(registros, indiceActual = 0) {
       <th>Hora</th>
       <th>Temp.</th>
       <th>Humedad</th>
-      <th>P. rocío</th>
-      <th>T − Td</th>
       <th>Viento</th>
       <th>Dir.</th>
       <th>Racha</th>
@@ -450,16 +409,12 @@ function construirTablaPronostico(registros, indiceActual = 0) {
     const vientoKmh = r.viento_ms !== null ? msAKmh(r.viento_ms).toFixed(0) : '—';
     const rachaKmh = r.racha_ms !== null ? msAKmh(r.racha_ms).toFixed(0) : '—';
     const lluvia = r.precip_mm !== null && r.precip_mm !== undefined ? r.precip_mm : 0;
-    const td = puntoRocio(r.temp_c, r.humedad_pct);
-    const dep = td !== null ? r.temp_c - td : null;
 
     filas += `
       <tr class="${i === indiceActual ? 'fila-actual' : ''}">
         <td>+${r.horizonte_h}h · ${etiquetaHora}</td>
         <td>${r.temp_c ?? '—'}°C</td>
         <td>${r.humedad_pct ?? '—'}%</td>
-        <td class="col-rocio">${td !== null ? td.toFixed(1) + '°C' : '—'}</td>
-        <td>${dep !== null ? dep.toFixed(1) + '°C' : '—'}</td>
         <td>${vientoKmh} km/h</td>
         <td class="dir-viento">${direccionATexto(r.viento_dir_deg)}</td>
         <td class="col-racha">${rachaKmh} km/h</td>
@@ -555,21 +510,18 @@ function dibujarGrafico72h(registros) {
   const altoUtil = h - padT - padB;
 
   const temps = registros.map(r => r.temp_c).filter(v => v !== null);
-  const rocios = registros.map(r => puntoRocio(r.temp_c, r.humedad_pct));
   const vientosKmh = registros.map(r => r.viento_ms !== null ? msAKmh(r.viento_ms) : null).filter(v => v !== null);
-  const escalaT = temps.concat(rocios.filter(v => v !== null));
-  const tMin = Math.min(...escalaT) - 2, tMax = Math.max(...escalaT) + 2;
+  const tMin = Math.min(...temps) - 2, tMax = Math.max(...temps) + 2;
   const vMin = 0, vMax = Math.max(...vientosKmh) + 5;
 
   const x = i => padL + (i / (registros.length - 1)) * anchoUtil;
   const yTemp = v => padT + altoUtil - ((v - tMin) / (tMax - tMin)) * altoUtil;
   const yViento = v => padT + altoUtil - ((v - vMin) / (vMax - vMin)) * altoUtil;
 
-  let pathTemp = '', pathViento = '', pathRocio = '';
+  let pathTemp = '', pathViento = '';
   registros.forEach((r, i) => {
     const cmd = i === 0 ? 'M' : 'L';
     if (r.temp_c !== null) pathTemp += `${cmd}${x(i).toFixed(1)},${yTemp(r.temp_c).toFixed(1)} `;
-    if (rocios[i] !== null) pathRocio += `${pathRocio ? 'L' : 'M'}${x(i).toFixed(1)},${yTemp(rocios[i]).toFixed(1)} `;
     if (r.viento_ms !== null) pathViento += `${cmd}${x(i).toFixed(1)},${yViento(msAKmh(r.viento_ms)).toFixed(1)} `;
   });
 
@@ -586,7 +538,6 @@ function dibujarGrafico72h(registros) {
     <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${h - padB}" stroke="#2A4A62"/>
     <line x1="${padL}" y1="${h - padB}" x2="${w - padR}" y2="${h - padB}" stroke="#2A4A62"/>
     <path d="${pathTemp}" class="linea-temp"/>
-    <path d="${pathRocio}" class="linea-rocio"/>
     <path d="${pathViento}" class="linea-viento"/>
     ${ejeX}
   `;
@@ -618,15 +569,6 @@ function renderTodo() {
 
   document.getElementById('lectura-temp').innerHTML = (actual.temp_c ?? '—') + '<span class="unidad">°C</span>';
   document.getElementById('lectura-humedad').innerHTML = (actual.humedad_pct ?? '—') + '<span class="unidad">%</span>';
-  const tdActual = puntoRocio(actual.temp_c, actual.humedad_pct);
-  document.getElementById('lectura-rocio').innerHTML = (tdActual !== null ? tdActual.toFixed(1) : '—') + '<span class="unidad">°C</span>';
-  document.getElementById('lectura-depresion').textContent = tdActual !== null
-    ? (() => {
-        const dep = actual.temp_c - tdActual;
-        const v = verificarLluvia(actual.precip_mm, dep).texto;
-        return `T − Td: ${dep.toFixed(1)} °C` + (v !== '—' ? ` · ${v}` : '');
-      })()
-    : '';
   document.getElementById('lectura-viento').innerHTML = formatoViento(actual.viento_ms);
   document.getElementById('lectura-racha').innerHTML = formatoViento(actual.racha_ms);
   document.getElementById('lectura-presion').innerHTML = (actual.presion_hpa ?? '—') + '<span class="unidad">hPa</span>';
